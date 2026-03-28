@@ -31,7 +31,7 @@ export default function Navbar() {
         <Link href="/" className="navbar__logo" id="navbar-logo">
           <span className="navbar__logo-icon">⬡</span>
           <span className="navbar__logo-text">
-            LOCAL<span className="navbar__logo-accent">SHOP</span>
+            QUICK<span className="navbar__logo-accent">IT</span>
           </span>
         </Link>
         <div className="navbar__links">

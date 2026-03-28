@@ -6,6 +6,7 @@ import { Suspense } from 'react'
 function OrderSuccessContent() {
   const params = useSearchParams()
   const id = params.get('id')
+  const address = params.get('address')
 
   return (
     <div className="page page--center">
@@ -14,6 +15,14 @@ function OrderSuccessContent() {
       <p className="success-msg">
         We&apos;ll call you to confirm delivery. Payment on delivery.
       </p>
+
+      {address && (
+        <div className="success-address" id="delivery-address">
+          <p className="success-address__label">📍 DELIVERING TO</p>
+          <p className="success-address__text">{address}</p>
+        </div>
+      )}
+
       <Link href="/" className="success-link" id="success-home-link">
         ← BACK TO HOME
       </Link>

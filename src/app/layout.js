@@ -17,7 +17,7 @@ const plusJakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata = {
-  title: "LocalShop — Your Street, Online",
+  title: "QUICKIT — Your Street, Online",
   description:
     "Discover and order from shops in your neighborhood. Hyperlocal e-commerce with cash on delivery.",
 };
